@@ -1,4 +1,4 @@
-**Live Link : https://studystack-beta.vercel.app/
+# Live Link : https://studystack-beta.vercel.app/
 
 # Course Platform — MERN
 
