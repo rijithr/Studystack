@@ -1,4 +1,6 @@
-# Course Platform (Udemy-style) — MERN
+**Live Link : https://studystack-beta.vercel.app/
+
+# Course Platform — MERN
 
 A course marketplace where instructors can register, create courses (title,
 description, thumbnail image, and an optional downloadable file), and
@@ -65,6 +67,6 @@ deploys on most free hosts — fine for demoing/grading, but for production
 you'd switch to Cloudinary or S3 (stretch goal, not required for grading).
 
 ## Deployed links
-- Backend: _add your Render/Railway URL here_
-- Frontend: _add your Vercel/Netlify URL here_
-- GitHub repo: _add your repo URL here_
+- Backend: https://studystack-xd9i.onrender.com/
+- Frontend: https://studystack-beta.vercel.app/
+- GitHub repo: https://github.com/rijithr/Studystack
